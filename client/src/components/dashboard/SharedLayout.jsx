@@ -1,6 +1,6 @@
 import { Container, Row, Col } from "react-bootstrap";
 import AppNavbar from "./dashboardLayouts/NavBar.jsx";
-import BigSidebar from "./dashboardLayouts/BigSideBar.jsx";
+import BigSidebar from "./dashboardLayouts/BigSidebar.jsx";
 import SmallSidebar from "./dashboardLayouts/SmallSidebar.jsx";
 import { Outlet } from "react-router-dom";
 

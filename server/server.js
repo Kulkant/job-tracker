@@ -14,6 +14,8 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.set("trust proxy", 1);
+
 app.use(helmet()); //secure headers
 
 const limiter = rateLimit({
